@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace ConsoleApp1
 {
-    static class Converter
+    public static class Converter
     {
         public static int Do(float x)
         {
